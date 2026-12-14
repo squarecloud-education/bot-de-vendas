@@ -1,4 +1,4 @@
 discord.py~=2.7
-mercadopago~=3.6
+mercadopago~=3.7
 SQLAlchemy~=2.1
 python-dotenv~=1.2

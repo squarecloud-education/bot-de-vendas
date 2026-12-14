@@ -74,7 +74,7 @@ Com o cargo de `CARGO_GESTOR_ID`, use `/gerenciar` para cadastrar os produtos e 
 ## 💻 Rodando no seu computador
 
 1. Instale as dependências: `pip install -r requirements.txt`
-2. Preencha as variáveis no arquivo `.env`.
+2. Copie o arquivo `.env.example` para `.env` e preencha as variáveis. O `.env` fica fora do Git: nunca publique o seu token.
 3. Rode o bot: `python main.py`
 
 Requer Python 3.10 ou mais recente.
